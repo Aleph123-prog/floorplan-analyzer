@@ -1,6 +1,13 @@
 # 模型文件
 
-本仓库不包含模型权重（太大）。以下是获取方式：
+本仓库不包含模型权重。预训练权重已发布到 GitHub Release，可直接下载：
+
+<https://github.com/Aleph123-prog/floorplan-analyzer/releases/tag/V1.0>
+
+- `direct_wall.pkl`（12.9MB）：CAD wall 分类器
+- `table_yolov8s.pt`（22.5MB）：表格检测 YOLOv8s
+
+下载后放入 `weights/` 目录即可推理。如需自行训练，方法如下：
 
 ## 1. CAD wall 分类器（12MB）
 
