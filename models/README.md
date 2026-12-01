@@ -10,7 +10,7 @@
 
 ```bash
 # 1. 生成候选线特征
-python3 tools/prep_line_data.py --out data/line_cls --n 1000
+python3 tools/make_line_dataset.py --out data/line_cls --limit 1000
 
 # 2. 训练
 python3 tools/train_line_cls.py --data data/line_cls --out models/direct_wall.pkl

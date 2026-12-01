@@ -114,8 +114,8 @@ RAW_TO_STANDARD = {1: 33, 2: 34, 3: 1, ...}
 # CAD：本地近似 PQ（非官方）
 python3 src/json_pq_eval.py --gt <gt.json> --pred <pred.json>
 
-# OCR：官方评估脚本
-python3 tools/ocr_eval_official.py <gt_dir> <pred_dir>
+# OCR：请使用赛事官方评估脚本（未随仓库分发，避免版权问题）
+# 仓库只提供自己的近似评估实现
 
 # 表格：COCO AP50/AP75
 python3 tools/eval_table.py --gt <gt.json> --pred <pred_dir>
@@ -142,7 +142,6 @@ python3 tools/eval_table.py --gt <gt.json> --pred <pred_dir>
 │   └── id_map.py             # 35 类三层编号映射
 ├── tools/
 │   ├── svg2json.py           # SVG → GT JSON
-│   ├── ocr_eval_official.py  # 官方 OCR 评估
 │   ├── eval_table.py         # COCO AP 评估
 │   ├── yolo2coco.py          # YOLO txt → COCO JSON
 │   └── ...
