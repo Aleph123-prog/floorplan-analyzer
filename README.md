@@ -1,4 +1,4 @@
-# 图纸智析 / FloorPlanAnalyzer
+# 建筑平面图多模态解析 / FloorPlanAnalyzer
 
 建筑平面图的结构化信息提取工具，将工程图纸从位图转换为可用的结构化数据。
 
